@@ -8,7 +8,7 @@ Este proyecto utiliza un ESP32-SE para interactuar con un GPS y un sensor de tem
 - **Backend:** ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) [NestJS](https://nestjs.com/)
 - **Firmware ESP32:** ![Arduino IDE](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) [Arduino IDE](https://www.arduino.cc/)
 - **GPS:** ![GPS](https://img.shields.io/badge/GPS-FF6F00?style=flat&logo=gps&logoColor=white) [GPS Module](https://www.u-blox.com/en/product/neo-6-series)
-- **Sensor de Temperatura:** ![Sensor DHT22](https://img.shields.io/badge/DHT22-FF6347?style=flat&logo=arduino&logoColor=white) [DHT22](https://www.adafruit.com/product/385)
+- **Sensor de Temperatura:** ![Sensor DS18B20](https://img.shields.io/badge/DHT22-FF6347?style=flat&logo=arduino&logoColor=white) [DS18B20](https://www.adafruit.com/product/381)
 
 ---
 
