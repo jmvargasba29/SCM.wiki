@@ -1,3 +1,5 @@
+La documentación básica para el desarrollo esta alojada en el siguiente link: [Carpeta de Desarrollo](https://ci2co0.sharepoint.com/:f:/r/sites/IDI/Documentos%20compartidos/1.%20Investigaci%C3%B3n/2025/Blockchain-SC-General/Documentaci%C3%B3n%20Desarrollo%20Proyecto%20SC?csf=1&web=1&e=O5E9NW)
+
 # Objetivo
 
 El objetivo del proyecto es diseñar y desarrollar un sistema de información para cadenas logísticas que permita la gestión y trazabilidad en tiempo real de envíos mediante la integración de IoT y blockchain.
